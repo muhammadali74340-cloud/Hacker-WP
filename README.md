@@ -1,4 +1,4 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:6a0dad,100:ab47bc&text=DARK%hacker&fontColor=ffffff&fontSize=85&fontAlignY=40&animation=twinkling&desc=Powered%20By%20×͜×%20≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟&descSize=20&descAlignY=65&stroke=ffffff&strokeWidth=1.2" width="100%"/><div style="
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:6a0dad,100:ab47bc&text=DARK%&HACKERfontColor=ffffff&fontSize=85&fontAlignY=40&animation=twinkling&desc=Powered%20By%20×͜×%20≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟&descSize=20&descAlignY=65&stroke=ffffff&strokeWidth=1.2" width="100%"/><div style="
   margin-top: -60px;
   text-align: center;
   font-size: 32px;
@@ -18,8 +18,8 @@
 </div><h1 align="center">
   <img src="https://img.shields.io/badge/-✨_×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟_INSIGHTS_✨-purple?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=0d1117&color=9d4edd" />
 </h1><div align="center">
-  <img src="https://komarev.com/ghpvc/?username=JawadTechYT&label=Views&color=9D00FF&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/github/stars/JawadTechYT/KHAN-MD?color=9D00FF&label=Stars&style=flat" alt="GitHub Stars" />
+  <img src="https://komarev.com/ghpvc/?username=×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟&label=Views&color=9D00FF&style=flat" alt="Profile Views" />
+  <img src="https://img.shields.io/github/stars/DarkTechYT/×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟?color=9D00FF&label=Stars&style=flat" alt="GitHub Stars" />
   <img src="https://img.shields.io/github/forks/JawadTechYT/KHAN-MD?style=flat&color=1E88E5&logo=github&logoColor=white&label=Forks" alt="GitHub Forks" />
   <img src="https://img.shields.io/github/followers/JawadTechYT?style=flat&color=43A047&logo=github&logoColor=white&label=Followers" alt="GitHub Followers" />
   <img src="https://img.shields.io/github/last-commit/JawadTechYT/KHAN-MD?style=flat&color=8E24AA&logo=git&logoColor=white&label=Last%20Commit" alt="Last Commit" />

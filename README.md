@@ -16,7 +16,7 @@
   padding: 12px 0;
 "> Built on Baileys • Designed for Speed • Enhanced for Stability • Powered by ×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟
 </div><h1 align="center">
-  <img src="https://img.shields.io/badge/-✨_KHAN--MD_INSIGHTS_✨-purple?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=0d1117&color=9d4edd" />
+  <img src="https://img.shields.io/badge/-✨_×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟_INSIGHTS_✨-purple?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=0d1117&color=9d4edd" />
 </h1><div align="center">
   <img src="https://komarev.com/ghpvc/?username=JawadTechYT&label=Views&color=9D00FF&style=flat" alt="Profile Views" />
   <img src="https://img.shields.io/github/stars/JawadTechYT/KHAN-MD?color=9D00FF&label=Stars&style=flat" alt="GitHub Stars" />

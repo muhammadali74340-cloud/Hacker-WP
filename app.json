@@ -1,8 +1,8 @@
 {
-  "name": "KHAN-MD",
-  "description": "Javascript WhatsApp bot made by Jᴀᴡᴀᴅ TᴇᴄʜX",
+  "name": "×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟",
+  "description": "Javascript WhatsApp bot made by ×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟 TᴇᴄʜX",
   "logo": "https://files.catbox.moe/6zd0ru.jpg",
-  "keywords": ["KHAN-MD"],
+  "keywords": ["×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟"],
   "success_url": "/",
   "stack": "container",
   "env": {
@@ -17,9 +17,9 @@
       "value": "."
     },
     "BOT_NAME": {
-      "description": "Your bot name (Default: KHAN-MD)",
+      "description": "Your bot name (Default: ×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟)",
       "required": false,
-      "value": "KHAN-MD"
+      "value": "×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟"
     },
     "MODE": {
       "description": "Bot mode: public/private/inbox/groups (Default: private)",
@@ -32,9 +32,9 @@
       "value": "923427582273"
     },
     "OWNER_NAME": {
-      "description": "Owner name (Default: Jᴀᴡᴀᴅ TᴇᴄʜX)",
+      "description": "Owner name (Default: ×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟 TᴇᴄʜX)",
       "required": false,
-      "value": "Jᴀᴡᴀᴅ TᴇᴄʜX"
+      "value": "×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟 TᴇᴄʜX"
     },
     "AUTO_REPLY": {
       "description": "Auto reply to messages: true/false (Default: false)",
@@ -164,7 +164,7 @@
     "DESCRIPTION": {
       "description": "Bot description",
       "required": false,
-      "value": "*© Powered by Jᴀᴡᴀᴅ TᴇᴄʜX*"
+      "value": "*© Powered by ×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟 TᴇᴄʜX*"
     }
   },
   "buildpacks": [

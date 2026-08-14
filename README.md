@@ -20,11 +20,11 @@
 </h1><div align="center">
   <img src="https://komarev.com/ghpvc/?username=×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟&label=Views&color=9D00FF&style=flat" alt="Profile Views" />
   <img src="https://img.shields.io/github/stars/DarkTechYT/×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟?color=9D00FF&label=Stars&style=flat" alt="GitHub Stars" />
-  <img src="https://img.shields.io/github/forks/JawadTechYT/KHAN-MD?style=flat&color=1E88E5&logo=github&logoColor=white&label=Forks" alt="GitHub Forks" />
-  <img src="https://img.shields.io/github/followers/JawadTechYT?style=flat&color=43A047&logo=github&logoColor=white&label=Followers" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/last-commit/JawadTechYT/KHAN-MD?style=flat&color=8E24AA&logo=git&logoColor=white&label=Last%20Commit" alt="Last Commit" />
-  <img src="https://img.shields.io/github/repo-size/JawadTechYT/KHAN-MD?style=flat&color=0097A7&logo=database&logoColor=white&label=Repo%20Size" alt="Repo Size" />
-  <img src="https://img.shields.io/github/package-json/v/JawadTechYT/KHAN-MD?style=flat&color=F57C00&logo=npm&logoColor=white&label=Version" alt="Package Version" />
+  <img src="https://img.shields.io/github/forks/DarkTechYT/×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟?style=flat&color=1E88E5&logo=github&logoColor=white&label=Forks" alt="GitHub Forks" />
+  <img src="https://img.shields.io/github/followers/DarkTechYT?style=flat&color=43A047&logo=github&logoColor=white&label=Followers" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/last-commit/DarkTechYT/Hacker?style=flat&color=8E24AA&logo=git&logoColor=white&label=Last%20Commit" alt="Last Commit" />
+  <img src="https://img.shields.io/github/repo-size/DarkTechYT/Hacker?style=flat&color=0097A7&logo=database&logoColor=white&label=Repo%20Size" alt="Repo Size" />
+  <img src="https://img.shields.io/github/package-json/v/DarkTechYT/Hacker?style=flat&color=F57C00&logo=npm&logoColor=white&label=Version" alt="Package Version" />
 </div>---
 
 «Deploy New Version "15.0.5"»
@@ -32,7 +32,7 @@
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/JawadTechXD/JawadTechXD/refs/heads/main/khanmd.jpg" width="300" style="border-radius: 20px; box-shadow: 0 0 20px #00ffff;"/>
+  <img src="https://raw.githubusercontent.com/JawadTechXD/DarkTechXD/refs/heads/main/khanmd.jpg" width="300" style="border-radius: 20px; box-shadow: 0 0 20px #00ffff;"/>
 </div>---
 
 <div align="center"> 
@@ -43,7 +43,7 @@
 
 <h2 align="center">🛰️ Deployment Steps</h2><div style="background: #000000; border: 1px solid #00ffff; border-radius: 15px; padding: 20px; box-shadow: 0 0 15px #00ffff; margin-bottom: 30px;">  <div style="background: #111111; padding: 15px; border-radius: 10px; border-left: 4px solid #ff00ff;">
     <p style="color: #00ffff; font-size: 16px;">🚀 First, star & fork the repo using the button below:</p>
-    <a href="https://github.com/JawadTechYT/KHAN-MD/fork" target="_blank">
+    <a href="https://github.com/DarkTechYT/Hacker/fork" target="_blank">
       <img src="https://img.shields.io/badge/FORK_REPOSITORY-008000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000"/>
     </a>
   </div></div><div style="background: #000000; border: 1px solid #ff00ff; border-radius: 15px; padding: 20px; box-shadow: 0 0 15px #ff00ff; margin-bottom: 30px;">  <div style="background: #111111; padding: 15px; border-radius: 10px; border-left: 4px solid #00ffff;">
@@ -57,7 +57,7 @@
 
 🚀 Pairing Dashboard
 
-«Securely link your device using the official KHAN-MD pairing portals below: if connection issues may require VPN activation to fix this issue.»
+«Securely link your device using the official ×͜× ≛⃝𝕯𝖆𝖗𝖐𓆪ꪾʜᴀᴄᴋᴀʀ𝄟 pairing portals below: if connection issues may require VPN activation to fix this issue.»
 
 <div align="center">🌊 GET SESSION ID
 
@@ -91,24 +91,24 @@
     </tr>
     <tr>
       <td>
-        <a href="https://app.koyeb.com/deploy?type=git&repository=github.com/JawadExtra/KHAN-MD" target="_blank">
+        <a href="https://app.koyeb.com/deploy?type=git&repository=github.com/DarkExtra/Hacker" target="_blank">
           <img src="https://img.shields.io/badge/Koyeb-FF009D?style=for-the-badge&logo=koyeb&logoColor=white&labelColor=000000"/>
         </a>
       </td>
       <td>
-        <a href="https://railway.app/new/template?template=https://github.com/JawadExtra/KHAN-MD" target="_blank">
+        <a href="https://railway.app/new/template?template=https://github.com/DarkExtra/Hacker" target="_blank">
           <img src="https://img.shields.io/badge/Railway-FF8700?style=for-the-badge&logo=railway&logoColor=white&labelColor=000000"/>
         </a>
       </td>
     </tr>
     <tr>
       <td>
-        <a href="https://render.com/deploy?repo=https://github.com/JawadExtra/KHAN-MD" target="_blank">
+        <a href="https://render.com/deploy?repo=https://github.com/DarkExtra/Hacker" target="_blank">
           <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white&labelColor=000000&color=007FFF"/>
         </a>
       </td>
       <td>
-        <a href="https://app.netlify.com/start/deploy?repository=https://github.com/JawadExtra/KHAN-MD" target="_blank">
+        <a href="https://app.netlify.com/start/deploy?repository=https://github.com/DarkExtra/Hacker" target="_blank">
           <img src="https://img.shields.io/badge/Netlify-CC00FF?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=000000"/>
         </a>
       </td>
@@ -172,7 +172,7 @@ KHAN-MD FEATURES
 
 <h2 align="center">
 🧾 PROJECT STATS KHAN-MD
-</h2><div align="center"><a href="https://github.com/JawadTechYT" target="_blank">
+</h2><div align="center"><a href="https://github.com/DarkTechYT" target="_blank">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=JawadTechYT&show_icons=true&theme=tokyonight&border_color=9D00FF&title_color=00ffff&icon_color=00ffff&text_color=ffffff" width="420" alt="GitHub Stats"/>
 </a></div>---
 
